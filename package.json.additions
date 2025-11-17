@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "generate:data": "tsx scripts/generate-synthetic-data.ts",
+    "seed:encrypted": "tsx scripts/seed-encrypted-data.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.10.0",
+    "lucide-react": "^latest",
+    "ethers": "^6.0.0"
+  }
+}
